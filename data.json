@@ -6,13 +6,13 @@
     "market_cap": 5023339642880,
     "market_cap_usd": 5023339642880,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 345.67,
     "per": 38.49,
     "pbr": 44.82,
     "forward_eps": 10.57,
     "forward_pe": 32.69,
-    "mdd": NaN,
-    "rsi": 49.88,
+    "mdd": -4.2,
+    "rsi": 53.08,
     "country": "US",
     "financials": [
       {
@@ -94,7 +94,7 @@
       345.87,
       338.65,
       337.76,
-      342.43
+      345.67
     ]
   },
   {
@@ -104,13 +104,13 @@
     "market_cap": 3601035427840,
     "market_cap_usd": 3601035427840,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 292.91,
     "per": 15.31,
     "pbr": 5.46,
     "forward_eps": 15.47,
     "forward_pe": 18.94,
-    "mdd": NaN,
-    "rsi": 53.69,
+    "mdd": -28.17,
+    "rsi": 56.02,
     "country": "US",
     "financials": [
       {
@@ -202,7 +202,7 @@
       285.17,
       268.85,
       282.49,
-      289.42
+      292.91
     ]
   },
   {
@@ -212,13 +212,13 @@
     "market_cap": 3465285206016,
     "market_cap_usd": 3465285206016,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 466.63,
     "per": 24.35,
     "pbr": 7.37,
     "forward_eps": 24.2,
     "forward_pe": 19.28,
-    "mdd": NaN,
-    "rsi": 46.77,
+    "mdd": -16.39,
+    "rsi": 49.79,
     "country": "US",
     "financials": [
       {
@@ -300,7 +300,7 @@
       450.0,
       439.91,
       452.15,
-      460.21
+      466.63
     ]
   },
   {
@@ -310,13 +310,13 @@
     "market_cap": 3403919917056,
     "market_cap_usd": 3403919917056,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 141.83,
     "per": 15.23,
     "pbr": 12.8,
     "forward_eps": 16.64,
     "forward_pe": 8.52,
-    "mdd": NaN,
-    "rsi": 46.73,
+    "mdd": -41.63,
+    "rsi": 47.44,
     "country": "US",
     "financials": [
       {
@@ -403,7 +403,7 @@
       138.81,
       127.53,
       141.22,
-      140.81
+      141.83
     ]
   },
   {
@@ -413,13 +413,13 @@
     "market_cap": 2965070413824,
     "market_cap_usd": 2965070413824,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 274.21,
     "per": 22.17,
     "pbr": 4.83,
     "forward_eps": 10.93,
     "forward_pe": 25.08,
-    "mdd": NaN,
-    "rsi": 63.03,
+    "mdd": -4.52,
+    "rsi": 63.69,
     "country": "US",
     "financials": [
       {
@@ -506,7 +506,7 @@
       254.52,
       252.39,
       264.38,
-      273.24
+      274.21
     ]
   },
   {
@@ -516,13 +516,13 @@
     "market_cap": 1905840619520,
     "market_cap_usd": 1905840619520,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 398.38,
     "per": 42.79,
     "pbr": 16.94,
     "forward_eps": 30.81,
     "forward_pe": 12.93,
-    "mdd": NaN,
-    "rsi": 67.04,
+    "mdd": -19.1,
+    "rsi": 66.44,
     "country": "US",
     "financials": [
       {
@@ -614,7 +614,7 @@
       316.6,
       350.15,
       390.33,
-      399.65
+      398.38
     ]
   },
   {
@@ -624,13 +624,13 @@
     "market_cap": 1883668611072,
     "market_cap_usd": 1883668611072,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 736.89,
     "per": 25.14,
     "pbr": 6.91,
     "forward_eps": 35.56,
     "forward_pe": 20.72,
-    "mdd": NaN,
-    "rsi": 67.57,
+    "mdd": -5.43,
+    "rsi": 68.75,
     "country": "US",
     "financials": [
       {
@@ -722,7 +722,7 @@
       625.22,
       686.82,
       712.46,
-      730.22
+      736.89
     ]
   },
   {
@@ -732,13 +732,13 @@
     "market_cap": 1805463060480,
     "market_cap_usd": 1805463060480,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 348.11,
     "per": 22.56,
     "pbr": 66.87,
     "forward_eps": 23.42,
     "forward_pe": 14.86,
-    "mdd": NaN,
-    "rsi": 48.02,
+    "mdd": -28.37,
+    "rsi": 47.42,
     "country": "US",
     "financials": [
       {
@@ -825,7 +825,7 @@
       357.3,
       330.97,
       355.06,
-      349.85
+      348.11
     ]
   },
   {
@@ -835,13 +835,13 @@
     "market_cap": 1555489226752,
     "market_cap_usd": 1555489226752,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 393.52,
     "per": 437.24,
     "pbr": 17.42,
     "forward_eps": 2.16,
     "forward_pe": 181.77,
-    "mdd": NaN,
-    "rsi": 55.52,
+    "mdd": -19.54,
+    "rsi": 55.27,
     "country": "US",
     "financials": [
       {
@@ -933,7 +933,7 @@
       410.65,
       349.17,
       393.33,
-      394.02
+      393.52
     ]
   },
   {
@@ -943,13 +943,13 @@
     "market_cap": 1248877477888,
     "market_cap_usd": 1248877477888,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 587.84,
     "per": 16.45,
     "pbr": 0.0,
     "forward_eps": 22.82,
     "forward_pe": 25.76,
-    "mdd": NaN,
-    "rsi": 62.7,
+    "mdd": -1.52,
+    "rsi": 64.18,
     "country": "US",
     "financials": [
       {
@@ -1036,7 +1036,7 @@
       581.95,
       560.72,
       576.17,
-      585.42
+      587.84
     ]
   },
   {
@@ -1046,13 +1046,13 @@
     "market_cap": 1202336563200,
     "market_cap_usd": 1202336563200,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 1349.81,
     "per": 43.81,
     "pbr": 29.87,
     "forward_eps": 50.89,
     "forward_pe": 26.52,
-    "mdd": NaN,
-    "rsi": 42.4,
+    "mdd": -8.5,
+    "rsi": 48.16,
     "country": "US",
     "financials": [
       {
@@ -1144,7 +1144,7 @@
       1424.07,
       1374.86,
       1315.0,
-      1329.23
+      1349.81
     ]
   },
   {
@@ -1154,13 +1154,13 @@
     "market_cap": 987512373248,
     "market_cap_usd": 987512373248,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 124.71,
     "per": 47.42,
     "pbr": 9.86,
     "forward_eps": 3.23,
     "forward_pe": 38.65,
-    "mdd": NaN,
-    "rsi": 48.43,
+    "mdd": -7.33,
+    "rsi": 52.86,
     "country": "US",
     "financials": [
       {
@@ -1252,7 +1252,7 @@
       126.51,
       124.17,
       121.78,
-      123.35
+      124.71
     ]
   },
   {
@@ -1303,20 +1303,20 @@
       }
     ],
     "history_prices": [
-      114087.65,
-      125910.51,
-      136198.91,
+      114087.66,
+      125910.52,
+      136198.92,
       145899.42,
-      149034.94,
-      157265.67,
+      149034.92,
+      157265.64,
       155403.94,
       177548.52,
-      186269.17,
+      186269.16,
       212137.17,
       184407.45,
-      179802.16,
-      195381.75,
-      176470.69,
+      179802.17,
+      195381.77,
+      176470.67,
       182825.39,
       202266.55,
       212085.3,
@@ -1365,13 +1365,13 @@
     "market_cap": 859512700928,
     "market_cap_usd": 859512700928,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 760.19,
     "per": 6.86,
     "pbr": 4.68,
     "forward_eps": 205.74,
     "forward_pe": 3.69,
-    "mdd": NaN,
-    "rsi": 51.11,
+    "mdd": -39.41,
+    "rsi": 49.93,
     "country": "US",
     "financials": [
       {
@@ -1458,7 +1458,7 @@
       727.08,
       756.75,
       806.37,
-      771.03
+      760.19
     ]
   },
   {
@@ -1468,13 +1468,13 @@
     "market_cap": 834106097664,
     "market_cap_usd": 834106097664,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 447.41,
     "per": 36.32,
     "pbr": 23.34,
     "forward_eps": 17.13,
     "forward_pe": 26.11,
-    "mdd": NaN,
-    "rsi": 62.81,
+    "mdd": -0.03,
+    "rsi": 66.64,
     "country": "US",
     "financials": [
       {
@@ -1566,7 +1566,7 @@
       430.97,
       429.4,
       428.21,
-      440.76
+      447.41
     ]
   },
   {
@@ -1576,13 +1576,13 @@
     "market_cap": 827222392832,
     "market_cap_usd": 827222392832,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 311.5,
     "per": 13.07,
     "pbr": 2.35,
     "forward_eps": 25.6,
     "forward_pe": 12.17,
-    "mdd": NaN,
-    "rsi": 45.93,
+    "mdd": -14.58,
+    "rsi": 48.66,
     "country": "US",
     "financials": [
       {
@@ -1669,7 +1669,7 @@
       317.85,
       302.9,
       304.23,
-      308.99
+      311.5
     ]
   },
   {
@@ -1679,13 +1679,13 @@
     "market_cap": 796252045312,
     "market_cap_usd": 796252045312,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 481.1,
     "per": 102.8,
     "pbr": 11.54,
     "forward_eps": 17.64,
     "forward_pe": 27.27,
-    "mdd": NaN,
-    "rsi": 53.11,
+    "mdd": -26.94,
+    "rsi": 51.97,
     "country": "US",
     "financials": [
       {
@@ -1767,7 +1767,7 @@
       451.14,
       420.28,
       512.84,
-      487.62
+      481.1
     ]
   },
   {
@@ -1777,13 +1777,13 @@
     "market_cap": 653328318464,
     "market_cap_usd": 653328318464,
     "currency": "USD",
-    "current_price": NaN,
-    "per": 16.19,
+    "current_price": 160.16,
+    "per": 16.48,
     "pbr": 2.46,
     "forward_eps": 12.18,
     "forward_pe": 13.15,
-    "mdd": NaN,
-    "rsi": 50.59,
+    "mdd": -14.5,
+    "rsi": 52.24,
     "country": "US",
     "financials": [
       {
@@ -1870,7 +1870,7 @@
       162.3,
       152.54,
       154.31,
-      159.18
+      160.16
     ]
   },
   {
@@ -1921,28 +1921,28 @@
       }
     ],
     "history_prices": [
-      586315.5,
-      662663.75,
+      586315.44,
+      662663.69,
       728244.94,
       739990.81,
-      750757.88,
-      889750.88,
+      750757.81,
+      889750.81,
       821233.19,
       861364.94,
-      928903.75,
+      928903.88,
       1040448.38,
       906102.12,
-      892373.31,
-      987494.38,
+      892373.25,
+      987494.44,
       914927.75,
       859031.88,
-      1007107.0,
+      1007106.94,
       1106150.62,
       1198329.88,
       1261090.12,
-      1653342.25,
+      1653342.12,
       1783765.88,
-      1903402.75,
+      1903402.88,
       2288192.25,
       2030243.5,
       2108707.0,
@@ -1950,9 +1950,9 @@
       2621662.25,
       2378425.25,
       2138131.0,
-      1806622.38,
+      1806622.5,
       1725216.5,
-      1685004.12,
+      1685004.0,
       1394689.0,
       1613406.0,
       1696773.62,
@@ -1983,13 +1983,13 @@
     "market_cap": 620508348416,
     "market_cap_usd": 620508348416,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 257.76,
     "per": 39.11,
     "pbr": 7.61,
     "forward_eps": 11.25,
     "forward_pe": 22.92,
-    "mdd": NaN,
-    "rsi": 40.24,
+    "mdd": -10.75,
+    "rsi": 43.15,
     "country": "US",
     "financials": [
       {
@@ -2081,7 +2081,7 @@
       268.29,
       258.48,
       254.11,
-      256.17
+      257.76
     ]
   },
   {
@@ -2091,13 +2091,13 @@
     "market_cap": 597182513152,
     "market_cap_usd": 597182513152,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 685.49,
     "per": 35.87,
     "pbr": 88.53,
     "forward_eps": 23.18,
     "forward_pe": 29.57,
-    "mdd": NaN,
-    "rsi": 60.35,
+    "mdd": 0.0,
+    "rsi": 65.23,
     "country": "US",
     "financials": [
       {
@@ -2184,7 +2184,7 @@
       668.06,
       661.33,
       654.8,
-      673.37
+      685.49
     ]
   },
   {
@@ -2194,13 +2194,13 @@
     "market_cap": 525252362240,
     "market_cap_usd": 525252362240,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 133.23,
     "per": 35.43,
     "pbr": 10.16,
     "forward_eps": 6.05,
     "forward_pe": 22.02,
-    "mdd": NaN,
-    "rsi": 74.9,
+    "mdd": -0.55,
+    "rsi": 76.48,
     "country": "US",
     "financials": [
       {
@@ -2282,7 +2282,7 @@
       109.46,
       117.58,
       130.97,
-      131.09
+      133.23
     ]
   },
   {
@@ -2292,13 +2292,13 @@
     "market_cap": 517239865344,
     "market_cap_usd": 517239865344,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 292.62,
     "per": 50.28,
     "pbr": -112.85,
     "forward_eps": 16.22,
     "forward_pe": 18.04,
-    "mdd": NaN,
-    "rsi": 54.42,
+    "mdd": -3.42,
+    "rsi": 56.91,
     "country": "US",
     "financials": [
       {
@@ -2390,7 +2390,7 @@
       289.55,
       290.78,
       285.17,
-      290.74
+      292.62
     ]
   },
   {
@@ -2400,13 +2400,13 @@
     "market_cap": 501561032704,
     "market_cap_usd": 501561032704,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 208.16,
     "per": 136.95,
     "pbr": 44.66,
     "forward_eps": 2.57,
     "forward_pe": 81.12,
-    "mdd": NaN,
-    "rsi": 68.57,
+    "mdd": -2.24,
+    "rsi": 68.74,
     "country": "US",
     "financials": [
       {
@@ -2488,7 +2488,7 @@
       177.92,
       179.83,
       204.26,
-      207.83
+      208.16
     ]
   },
   {
@@ -2498,13 +2498,13 @@
     "market_cap": 466765152256,
     "market_cap_usd": 466765152256,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 1051.81,
     "per": 47.0,
     "pbr": 19.56,
     "forward_eps": 25.06,
     "forward_pe": 41.96,
-    "mdd": NaN,
-    "rsi": 49.72,
+    "mdd": -5.96,
+    "rsi": 51.49,
     "country": "US",
     "financials": [
       {
@@ -2596,7 +2596,7 @@
       1105.04,
       1048.88,
       1041.02,
-      1046.57
+      1051.81
     ]
   },
   {
@@ -2606,13 +2606,13 @@
     "market_cap": 409236406272,
     "market_cap_usd": 409236406272,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 209.73,
     "per": 15.4,
     "pbr": 2.11,
     "forward_eps": 16.25,
     "forward_pe": 12.9,
-    "mdd": NaN,
-    "rsi": 52.18,
+    "mdd": -10.58,
+    "rsi": 53.77,
     "country": "US",
     "financials": [
       {
@@ -2694,7 +2694,7 @@
       212.31,
       198.47,
       200.57,
-      208.5
+      209.73
     ]
   },
   {
@@ -2704,13 +2704,13 @@
     "market_cap": 409065553920,
     "market_cap_usd": 409065553920,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 176.49,
     "per": 26.58,
     "pbr": 7.53,
     "forward_eps": 7.44,
     "forward_pe": 23.72,
-    "mdd": NaN,
-    "rsi": 60.25,
+    "mdd": -0.98,
+    "rsi": 63.37,
     "country": "US",
     "financials": [
       {
@@ -2802,7 +2802,7 @@
       175.88,
       173.06,
       174.28,
-      175.13
+      176.49
     ]
   },
   {
@@ -2812,13 +2812,13 @@
     "market_cap": 404679950336,
     "market_cap_usd": 404679950336,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 94.07,
     "per": 27.59,
     "pbr": 10.83,
     "forward_eps": 3.53,
     "forward_pe": 26.62,
-    "mdd": NaN,
-    "rsi": 45.63,
+    "mdd": -5.93,
+    "rsi": 48.5,
     "country": "US",
     "financials": [
       {
@@ -2910,7 +2910,7 @@
       95.72,
       94.18,
       93.38,
-      93.59
+      94.07
     ]
   },
   {
@@ -2920,13 +2920,13 @@
     "market_cap": 372130709504,
     "market_cap_usd": 372130709504,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 360.12,
     "per": 41.16,
     "pbr": 21.24,
     "forward_eps": 9.34,
     "forward_pe": 38.54,
-    "mdd": NaN,
-    "rsi": 61.94,
+    "mdd": -7.25,
+    "rsi": 63.57,
     "country": "US",
     "financials": [
       {
@@ -3018,7 +3018,7 @@
       336.82,
       346.19,
       339.44,
-      356.07
+      360.12
     ]
   },
   {
@@ -3028,13 +3028,13 @@
     "market_cap": 342324019200,
     "market_cap_usd": 342324019200,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 138.86,
     "per": 140.26,
     "pbr": 7.63,
-    "forward_eps": 8.91,
-    "forward_pe": 15.58,
-    "mdd": NaN,
-    "rsi": 46.75,
+    "forward_eps": 8.87,
+    "forward_pe": 15.66,
+    "mdd": -10.42,
+    "rsi": 49.13,
     "country": "US",
     "financials": [
       {
@@ -3116,7 +3116,7 @@
       143.64,
       138.29,
       136.02,
-      137.88
+      138.86
     ]
   },
   {
@@ -3126,13 +3126,13 @@
     "market_cap": 331686084608,
     "market_cap_usd": 331686084608,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 332.4,
     "per": 23.08,
     "pbr": 18.29,
     "forward_eps": 15.66,
     "forward_pe": 21.22,
-    "mdd": NaN,
-    "rsi": 42.55,
+    "mdd": -14.03,
+    "rsi": 43.76,
     "country": "US",
     "financials": [
       {
@@ -3214,7 +3214,7 @@
       356.79,
       346.02,
       332.2,
-      331.41
+      332.4
     ]
   },
   {
@@ -3224,13 +3224,13 @@
     "market_cap": 327414939648,
     "market_cap_usd": 327414939648,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 47.45,
     "per": 11.32,
     "pbr": 1.21,
     "forward_eps": 5.15,
     "forward_pe": 9.21,
-    "mdd": NaN,
-    "rsi": 47.76,
+    "mdd": -26.39,
+    "rsi": 51.88,
     "country": "US",
     "financials": [
       {
@@ -3322,7 +3322,7 @@
       46.8,
       45.33,
       46.56,
-      46.89
+      47.45
     ]
   },
   {
@@ -3332,13 +3332,13 @@
     "market_cap": 313921536000,
     "market_cap_usd": 313921536000,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 350.35,
     "per": 20.0,
     "pbr": 3.2,
     "forward_eps": 23.63,
     "forward_pe": 14.82,
-    "mdd": NaN,
-    "rsi": 42.99,
+    "mdd": -23.14,
+    "rsi": 46.39,
     "country": "US",
     "financials": [
       {
@@ -3420,7 +3420,7 @@
       359.84,
       341.69,
       347.28,
-      346.31
+      350.35
     ]
   },
   {
@@ -3430,13 +3430,13 @@
     "market_cap": 303327051776,
     "market_cap_usd": 303327051776,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 57.07,
     "per": null,
     "pbr": 2.64,
     "forward_eps": 1.79,
     "forward_pe": 31.81,
-    "mdd": NaN,
-    "rsi": 47.81,
+    "mdd": -59.91,
+    "rsi": 46.44,
     "country": "US",
     "financials": [
       {
@@ -3523,7 +3523,7 @@
       58.51,
       54.65,
       58.8,
-      58.0
+      57.07
     ]
   },
   {
@@ -3533,13 +3533,13 @@
     "market_cap": 287369330688,
     "market_cap_usd": 287369330688,
     "currency": "USD",
-    "current_price": NaN,
-    "per": 27.11,
+    "current_price": 184.37,
+    "per": 26.92,
     "pbr": -36.21,
     "forward_eps": 9.0,
     "forward_pe": 20.48,
-    "mdd": NaN,
-    "rsi": 47.23,
+    "mdd": -13.23,
+    "rsi": 50.75,
     "country": "US",
     "financials": [
       {
@@ -3579,59 +3579,59 @@
       }
     ],
     "history_prices": [
-      156.97,
-      156.24,
-      158.49,
-      169.22,
-      168.63,
-      174.89,
-      178.17,
-      182.76,
-      178.75,
-      182.09,
-      165.67,
-      170.23,
-      160.39,
-      160.82,
-      155.47,
-      157.78,
-      155.16,
-      161.47,
-      163.61,
-      168.14,
-      186.45,
-      185.84,
-      174.43,
-      175.32,
-      181.23,
-      175.43,
-      179.23,
-      180.72,
-      180.08,
-      191.34,
-      191.36,
-      189.2,
-      187.96,
-      188.77,
-      186.63,
-      190.26,
-      180.98,
-      189.44,
-      187.02,
-      188.86,
-      187.46,
-      201.19,
-      205.2,
-      199.47,
-      208.79,
-      197.88,
-      198.96,
-      184.09,
-      187.8,
-      190.62,
-      179.46,
-      180.94,
-      183.87
+      155.6,
+      154.88,
+      157.11,
+      167.75,
+      167.17,
+      173.37,
+      176.62,
+      181.17,
+      177.19,
+      180.51,
+      164.23,
+      168.75,
+      159.0,
+      159.42,
+      154.11,
+      156.4,
+      153.81,
+      160.06,
+      162.19,
+      166.68,
+      184.83,
+      184.23,
+      172.91,
+      173.79,
+      179.65,
+      173.9,
+      177.67,
+      179.15,
+      178.51,
+      189.67,
+      189.69,
+      187.55,
+      186.32,
+      187.13,
+      185.01,
+      188.6,
+      179.4,
+      187.79,
+      185.39,
+      187.22,
+      185.83,
+      199.44,
+      203.41,
+      197.73,
+      206.97,
+      196.16,
+      197.23,
+      182.49,
+      186.17,
+      188.96,
+      177.9,
+      179.37,
+      184.37
     ]
   },
   {
@@ -3641,13 +3641,13 @@
     "market_cap": 285244751872,
     "market_cap_usd": 285244751872,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 211.38,
     "per": 34.37,
     "pbr": 4.12,
     "forward_eps": 8.09,
     "forward_pe": 26.11,
-    "mdd": NaN,
-    "rsi": 63.16,
+    "mdd": -6.28,
+    "rsi": 65.41,
     "country": "US",
     "financials": [
       {
@@ -3739,7 +3739,7 @@
       206.26,
       206.04,
       201.7,
-      209.39
+      211.38
     ]
   },
   {
@@ -3749,13 +3749,13 @@
     "market_cap": 269835599872,
     "market_cap_usd": 269835599872,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 728.27,
     "per": 38.41,
     "pbr": 4.93,
     "forward_eps": 27.78,
     "forward_pe": 26.21,
-    "mdd": NaN,
-    "rsi": 59.06,
+    "mdd": 0.0,
+    "rsi": 61.62,
     "country": "US",
     "financials": [
       {
@@ -3837,7 +3837,7 @@
       705.43,
       670.87,
       712.39,
-      719.78
+      728.27
     ]
   },
   {
@@ -3847,13 +3847,13 @@
     "market_cap": 269422313472,
     "market_cap_usd": 269422313472,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 588.78,
     "per": 23.11,
     "pbr": 12.54,
     "forward_eps": 32.19,
     "forward_pe": 18.29,
-    "mdd": NaN,
-    "rsi": 53.11,
+    "mdd": -44.92,
+    "rsi": 53.77,
     "country": "US",
     "financials": [
       {
@@ -3940,7 +3940,7 @@
       586.44,
       530.0,
       571.11,
-      586.4
+      588.78
     ]
   },
   {
@@ -3950,13 +3950,13 @@
     "market_cap": 269333905408,
     "market_cap_usd": 269333905408,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 65.59,
     "per": 18.96,
     "pbr": 9.2,
     "forward_eps": 3.76,
     "forward_pe": 17.45,
-    "mdd": NaN,
-    "rsi": 62.03,
+    "mdd": -39.8,
+    "rsi": 64.21,
     "country": "US",
     "financials": [
       {
@@ -4038,7 +4038,7 @@
       57.98,
       61.89,
       61.53,
-      64.75
+      65.59
     ]
   },
   {
@@ -4048,13 +4048,13 @@
     "market_cap": 268915228672,
     "market_cap_usd": 268915228672,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 284.53,
     "per": 24.28,
     "pbr": 7.57,
     "forward_eps": 13.26,
     "forward_pe": 21.46,
-    "mdd": NaN,
-    "rsi": 63.6,
+    "mdd": -13.21,
+    "rsi": 66.2,
     "country": "US",
     "financials": [
       {
@@ -4136,7 +4136,7 @@
       270.61,
       275.3,
       276.58,
-      280.08
+      284.53
     ]
   },
   {
@@ -4146,13 +4146,13 @@
     "market_cap": 268365201408,
     "market_cap_usd": 268365201408,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 293.69,
     "per": 38.09,
     "pbr": 13.99,
     "forward_eps": 11.77,
     "forward_pe": 24.95,
-    "mdd": NaN,
-    "rsi": 53.87,
+    "mdd": -11.2,
+    "rsi": 53.86,
     "country": "US",
     "financials": [
       {
@@ -4239,7 +4239,7 @@
       282.19,
       275.85,
       299.9,
-      293.7
+      293.69
     ]
   },
   {
@@ -4249,13 +4249,13 @@
     "market_cap": 257711865856,
     "market_cap_usd": 257711865856,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 476.44,
     "per": 27.62,
     "pbr": 17.96,
     "forward_eps": 25.18,
     "forward_pe": 18.92,
-    "mdd": NaN,
-    "rsi": 54.53,
+    "mdd": -2.47,
+    "rsi": 56.1,
     "country": "US",
     "financials": [
       {
@@ -4342,7 +4342,7 @@
       485.35,
       472.32,
       475.54,
-      473.88
+      476.44
     ]
   },
   {
@@ -4352,13 +4352,13 @@
     "market_cap": 239667724288,
     "market_cap_usd": 239667724288,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 79.84,
     "per": 11.2,
     "pbr": 1.51,
     "forward_eps": 7.99,
     "forward_pe": 9.99,
-    "mdd": NaN,
-    "rsi": 50.97,
+    "mdd": -16.49,
+    "rsi": 52.55,
     "country": "US",
     "financials": [
       {
@@ -4450,7 +4450,7 @@
       80.59,
       75.61,
       78.4,
-      79.41
+      79.84
     ]
   },
   {
@@ -4460,13 +4460,13 @@
     "market_cap": 236282740736,
     "market_cap_usd": 236282740736,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 819.19,
     "per": 11.78,
     "pbr": 2.23,
     "forward_eps": 74.18,
     "forward_pe": 11.04,
-    "mdd": NaN,
-    "rsi": 47.38,
+    "mdd": -28.24,
+    "rsi": 48.5,
     "country": "US",
     "financials": [
       {
@@ -4553,7 +4553,7 @@
       819.5,
       792.53,
       822.92,
-      815.61
+      819.19
     ]
   },
   {
@@ -4563,13 +4563,13 @@
     "market_cap": 233329328128,
     "market_cap_usd": 233329328128,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 508.25,
     "per": 33.75,
     "pbr": 5.92,
     "forward_eps": 19.56,
     "forward_pe": 25.98,
-    "mdd": NaN,
-    "rsi": 47.9,
+    "mdd": -6.7,
+    "rsi": 50.84,
     "country": "US",
     "financials": [
       {
@@ -4656,7 +4656,7 @@
       528.92,
       504.56,
       494.15,
-      504.7
+      508.25
     ]
   },
   {
@@ -4666,13 +4666,13 @@
     "market_cap": 232753217536,
     "market_cap_usd": 232753217536,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 136.27,
     "per": 24.2,
     "pbr": 2.12,
     "forward_eps": 8.6,
     "forward_pe": 15.85,
-    "mdd": NaN,
-    "rsi": 70.26,
+    "mdd": -0.27,
+    "rsi": 72.1,
     "country": "US",
     "financials": [
       {
@@ -4759,7 +4759,7 @@
       129.03,
       130.68,
       129.12,
-      134.94
+      136.27
     ]
   },
   {
@@ -4769,13 +4769,13 @@
     "market_cap": 231561101312,
     "market_cap_usd": 231561101312,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 179.99,
     "per": 110.42,
     "pbr": 18.16,
     "forward_eps": 2.47,
     "forward_pe": 72.99,
-    "mdd": NaN,
-    "rsi": 69.58,
+    "mdd": -2.44,
+    "rsi": 70.42,
     "country": "US",
     "financials": [
       {
@@ -4862,7 +4862,7 @@
       141.67,
       161.28,
       165.71,
-      178.48
+      179.99
     ]
   },
   {
@@ -4872,13 +4872,13 @@
     "market_cap": 212576452608,
     "market_cap_usd": 212576452608,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 51.29,
     "per": 13.08,
     "pbr": 2.01,
     "forward_eps": 5.32,
     "forward_pe": 9.65,
-    "mdd": NaN,
-    "rsi": 71.4,
+    "mdd": -0.25,
+    "rsi": 73.22,
     "country": "US",
     "financials": [
       {
@@ -4960,7 +4960,7 @@
       48.45,
       47.93,
       50.11,
-      50.86
+      51.29
     ]
   },
   {
@@ -4970,13 +4970,13 @@
     "market_cap": 202581393408,
     "market_cap_usd": 202581393408,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 287.03,
     "per": 22.71,
     "pbr": -590.6,
     "forward_eps": 13.62,
     "forward_pe": 21.07,
-    "mdd": NaN,
-    "rsi": 60.25,
+    "mdd": -13.77,
+    "rsi": 62.83,
     "country": "US",
     "financials": [
       {
@@ -5058,7 +5058,7 @@
       284.64,
       283.78,
       282.6,
-      284.84
+      287.03
     ]
   },
   {
@@ -5068,13 +5068,13 @@
     "market_cap": 193413840896,
     "market_cap_usd": 193413840896,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 141.93,
     "per": 17.85,
     "pbr": 8.68,
     "forward_eps": 8.55,
     "forward_pe": 16.59,
-    "mdd": NaN,
-    "rsi": 54.33,
+    "mdd": -13.8,
+    "rsi": 58.82,
     "country": "US",
     "financials": [
       {
@@ -5161,7 +5161,7 @@
       138.17,
       133.97,
       139.37,
-      139.7
+      141.93
     ]
   },
   {
@@ -5171,13 +5171,13 @@
     "market_cap": 187101659136,
     "market_cap_usd": 187101659136,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 108.03,
     "per": 40.31,
     "pbr": 3.67,
     "forward_eps": 5.93,
     "forward_pe": 18.21,
-    "mdd": NaN,
-    "rsi": 54.52,
+    "mdd": -14.48,
+    "rsi": 57.74,
     "country": "US",
     "financials": [
       {
@@ -5264,7 +5264,7 @@
       103.81,
       104.1,
       104.93,
-      106.77
+      108.03
     ]
   },
   {
@@ -5274,13 +5274,13 @@
     "market_cap": 185747046400,
     "market_cap_usd": 185747046400,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 112.22,
     "per": 10.94,
     "pbr": 0.97,
     "forward_eps": 13.14,
     "forward_pe": 8.54,
-    "mdd": NaN,
-    "rsi": 45.73,
+    "mdd": -23.35,
+    "rsi": 47.68,
     "country": "US",
     "financials": [
       {
@@ -5372,7 +5372,7 @@
       116.59,
       107.68,
       110.44,
-      111.48
+      112.22
     ]
   },
   {
@@ -5382,13 +5382,13 @@
     "market_cap": 176400203776,
     "market_cap_usd": 176400203776,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 164.86,
     "per": 12.98,
     "pbr": 5.81,
     "forward_eps": 12.14,
     "forward_pe": 13.58,
-    "mdd": NaN,
-    "rsi": 50.95,
+    "mdd": -35.64,
+    "rsi": 51.45,
     "country": "US",
     "financials": [
       {
@@ -5480,7 +5480,7 @@
       161.97,
       155.65,
       168.85,
-      164.19
+      164.86
     ]
   },
   {
@@ -5490,13 +5490,13 @@
     "market_cap": 176068837376,
     "market_cap_usd": 176068837376,
     "currency": "USD",
-    "current_price": NaN,
-    "per": 15.21,
+    "current_price": 83.95,
+    "per": 15.04,
     "pbr": 2.86,
     "forward_eps": 4.37,
     "forward_pe": 19.21,
-    "mdd": NaN,
-    "rsi": 52.11,
+    "mdd": -13.09,
+    "rsi": 53.93,
     "country": "US",
     "financials": [
       {
@@ -5583,7 +5583,7 @@
       87.44,
       80.04,
       82.24,
-      83.53
+      83.95
     ]
   },
   {
@@ -5593,13 +5593,13 @@
     "market_cap": 172392054784,
     "market_cap_usd": 172392054784,
     "currency": "USD",
-    "current_price": NaN,
-    "per": 22.95,
+    "current_price": 290.1,
+    "per": 22.63,
     "pbr": 7.83,
     "forward_eps": 14.47,
     "forward_pe": 20.04,
-    "mdd": NaN,
-    "rsi": 49.75,
+    "mdd": -7.33,
+    "rsi": 51.16,
     "country": "US",
     "financials": [
       {
@@ -5686,7 +5686,7 @@
       302.24,
       286.6,
       281.92,
-      288.9
+      290.1
     ]
   },
   {
@@ -5696,13 +5696,13 @@
     "market_cap": 168488599552,
     "market_cap_usd": 168488599552,
     "currency": "USD",
-    "current_price": NaN,
-    "per": 39.52,
+    "current_price": 239.49,
+    "per": 39.65,
     "pbr": 3.14,
     "forward_eps": 9.32,
     "forward_pe": 25.71,
-    "mdd": NaN,
-    "rsi": 58.59,
+    "mdd": -0.6,
+    "rsi": 61.44,
     "country": "US",
     "financials": [
       {
@@ -5789,7 +5789,7 @@
       232.21,
       222.0,
       232.78,
-      236.64
+      239.49
     ]
   },
   {
@@ -5799,13 +5799,13 @@
     "market_cap": 164639424512,
     "market_cap_usd": 164639424512,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 24.44,
     "per": 13.07,
     "pbr": 1.55,
     "forward_eps": 2.59,
     "forward_pe": 9.42,
-    "mdd": NaN,
-    "rsi": 69.62,
+    "mdd": -14.03,
+    "rsi": 71.86,
     "country": "US",
     "financials": [
       {
@@ -5892,7 +5892,7 @@
       22.9,
       22.53,
       23.62,
-      24.18
+      24.44
     ]
   },
   {
@@ -5902,13 +5902,13 @@
     "market_cap": 161081344000,
     "market_cap_usd": 161081344000,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 136.24,
     "per": 14.36,
     "pbr": 2.44,
     "forward_eps": 11.07,
     "forward_pe": 12.31,
-    "mdd": NaN,
-    "rsi": 53.24,
+    "mdd": -11.11,
+    "rsi": 54.7,
     "country": "US",
     "financials": [
       {
@@ -6000,7 +6000,7 @@
       137.33,
       128.37,
       129.81,
-      135.37
+      136.24
     ]
   },
   {
@@ -6010,13 +6010,13 @@
     "market_cap": 152720490496,
     "market_cap_usd": 152720490496,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 139.58,
     "per": 25.33,
     "pbr": 14.23,
     "forward_eps": 5.7,
     "forward_pe": 24.5,
-    "mdd": NaN,
-    "rsi": 51.63,
+    "mdd": -17.34,
+    "rsi": 52.73,
     "country": "US",
     "financials": [
       {
@@ -6103,7 +6103,7 @@
       138.83,
       135.14,
       140.01,
-      138.94
+      139.58
     ]
   },
   {
@@ -6113,13 +6113,13 @@
     "market_cap": 152243093504,
     "market_cap_usd": 152243093504,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 26.71,
     "per": 38.16,
     "pbr": 1.71,
     "forward_eps": 2.88,
     "forward_pe": 9.28,
-    "mdd": NaN,
-    "rsi": 38.74,
+    "mdd": -13.8,
+    "rsi": 41.92,
     "country": "US",
     "financials": [
       {
@@ -6211,7 +6211,7 @@
       28.86,
       27.82,
       25.79,
-      26.45
+      26.71
     ]
   },
   {
@@ -6221,13 +6221,13 @@
     "market_cap": 151927013376,
     "market_cap_usd": 151927013376,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 438.28,
     "per": 53.0,
     "pbr": 9.5,
     "forward_eps": 12.47,
     "forward_pe": 35.15,
-    "mdd": NaN,
-    "rsi": 57.92,
+    "mdd": -27.42,
+    "rsi": 58.93,
     "country": "US",
     "financials": [
       {
@@ -6309,7 +6309,7 @@
       421.63,
       402.67,
       417.49,
-      436.0
+      438.28
     ]
   },
   {
@@ -6319,13 +6319,13 @@
     "market_cap": 138687119360,
     "market_cap_usd": 138687119360,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 362.98,
     "per": 12.72,
     "pbr": 1.9,
     "forward_eps": 29.49,
     "forward_pe": 12.31,
-    "mdd": NaN,
-    "rsi": 47.33,
+    "mdd": -5.27,
+    "rsi": 50.28,
     "country": "US",
     "financials": [
       {
@@ -6412,7 +6412,7 @@
       376.24,
       356.23,
       354.56,
-      360.47
+      362.98
     ]
   },
   {
@@ -6422,13 +6422,13 @@
     "market_cap": 136296480768,
     "market_cap_usd": 136296480768,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 470.15,
     "per": 28.09,
     "pbr": 6.92,
     "forward_eps": 20.17,
     "forward_pe": 23.3,
-    "mdd": NaN,
-    "rsi": 56.56,
+    "mdd": -9.2,
+    "rsi": 57.37,
     "country": "US",
     "financials": [
       {
@@ -6520,7 +6520,7 @@
       469.16,
       459.89,
       461.33,
-      468.76
+      470.15
     ]
   },
   {
@@ -6530,13 +6530,13 @@
     "market_cap": 133150834688,
     "market_cap_usd": 133150834688,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 225.76,
     "per": 15.44,
     "pbr": 4.18,
     "forward_eps": 15.66,
     "forward_pe": 14.41,
-    "mdd": NaN,
-    "rsi": 44.14,
+    "mdd": -20.21,
+    "rsi": 45.54,
     "country": "US",
     "financials": [
       {
@@ -6628,7 +6628,7 @@
       256.63,
       238.93,
       222.15,
-      223.89
+      225.76
     ]
   },
   {
@@ -6638,13 +6638,13 @@
     "market_cap": 133044551680,
     "market_cap_usd": 133044551680,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 230.46,
     "per": 11.61,
     "pbr": 3.87,
     "forward_eps": 15.94,
     "forward_pe": 14.46,
-    "mdd": NaN,
-    "rsi": 50.15,
+    "mdd": -4.38,
+    "rsi": 54.91,
     "country": "US",
     "financials": [
       {
@@ -6736,7 +6736,7 @@
       229.16,
       223.23,
       226.08,
-      227.47
+      230.46
     ]
   },
   {
@@ -6746,13 +6746,13 @@
     "market_cap": 128551223296,
     "market_cap_usd": 128551223296,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 162.22,
     "per": 16.74,
     "pbr": 19.64,
     "forward_eps": 2.07,
     "forward_pe": 78.38,
-    "mdd": NaN,
-    "rsi": 47.13,
+    "mdd": -36.22,
+    "rsi": 48.73,
     "country": "US",
     "financials": [
       {
@@ -6844,7 +6844,7 @@
       169.49,
       159.87,
       156.34,
-      161.19
+      162.22
     ]
   },
   {
@@ -6854,13 +6854,13 @@
     "market_cap": 125923852288,
     "market_cap_usd": 125923852288,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 61.67,
     "per": 37.15,
     "pbr": 4.55,
     "forward_eps": 4.4,
     "forward_pe": 14.0,
-    "mdd": NaN,
-    "rsi": 42.31,
+    "mdd": -30.11,
+    "rsi": 44.63,
     "country": "US",
     "financials": [
       {
@@ -6942,7 +6942,7 @@
       64.56,
       60.37,
       59.83,
-      61.22
+      61.67
     ]
   },
   {
@@ -6952,13 +6952,13 @@
     "market_cap": 125371645952,
     "market_cap_usd": 125371645952,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 317.59,
     "per": 28.16,
     "pbr": 24.67,
     "forward_eps": 13.52,
     "forward_pe": 23.49,
-    "mdd": NaN,
-    "rsi": 54.84,
+    "mdd": -2.36,
+    "rsi": 59.58,
     "country": "US",
     "financials": [
       {
@@ -7045,7 +7045,7 @@
       318.14,
       311.3,
       311.02,
-      312.5
+      317.59
     ]
   },
   {
@@ -7055,13 +7055,13 @@
     "market_cap": 124709314560,
     "market_cap_usd": 124709314560,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 156.67,
     "per": 13.96,
     "pbr": 3.04,
     "forward_eps": 16.1,
     "forward_pe": 9.73,
-    "mdd": NaN,
-    "rsi": 22.6,
+    "mdd": -41.33,
+    "rsi": 27.42,
     "country": "US",
     "financials": [
       {
@@ -7153,7 +7153,7 @@
       179.72,
       164.09,
       157.66,
-      153.8
+      156.67
     ]
   },
   {
@@ -7163,13 +7163,13 @@
     "market_cap": 115600031744,
     "market_cap_usd": 115600031744,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 94.26,
     "per": 18.16,
     "pbr": 2.45,
     "forward_eps": 6.31,
     "forward_pe": 14.94,
-    "mdd": NaN,
-    "rsi": 47.98,
+    "mdd": -10.55,
+    "rsi": 51.35,
     "country": "US",
     "financials": [
       {
@@ -7261,7 +7261,7 @@
       93.33,
       90.59,
       92.49,
-      93.34
+      94.26
     ]
   },
   {
@@ -7271,13 +7271,13 @@
     "market_cap": 115240394752,
     "market_cap_usd": 115240394752,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 321.96,
     "per": 25.8,
     "pbr": 4.33,
     "forward_eps": 13.24,
     "forward_pe": 24.32,
-    "mdd": NaN,
-    "rsi": 59.61,
+    "mdd": -0.38,
+    "rsi": 61.92,
     "country": "US",
     "financials": [
       {
@@ -7369,7 +7369,7 @@
       318.13,
       314.63,
       312.28,
-      319.65
+      321.96
     ]
   },
   {
@@ -7379,13 +7379,13 @@
     "market_cap": 113819000832,
     "market_cap_usd": 113819000832,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 298.98,
     "per": 31.77,
     "pbr": 4.85,
     "forward_eps": 16.28,
     "forward_pe": 18.37,
-    "mdd": NaN,
-    "rsi": 42.34,
+    "mdd": -22.55,
+    "rsi": 46.2,
     "country": "US",
     "financials": [
       {
@@ -7477,7 +7477,7 @@
       316.29,
       300.61,
       290.35,
-      295.44
+      298.98
     ]
   },
   {
@@ -7487,13 +7487,13 @@
     "market_cap": 113786290176,
     "market_cap_usd": 113786290176,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 153.0,
     "per": 16.59,
     "pbr": -10.97,
     "forward_eps": 12.23,
     "forward_pe": 12.51,
-    "mdd": NaN,
-    "rsi": 49.19,
+    "mdd": -30.0,
+    "rsi": 51.67,
     "country": "US",
     "financials": [
       {
@@ -7580,7 +7580,7 @@
       150.08,
       155.47,
       153.22,
-      151.22
+      153.0
     ]
   },
   {
@@ -7590,13 +7590,13 @@
     "market_cap": 110170546176,
     "market_cap_usd": 110170546176,
     "currency": "USD",
-    "current_price": NaN,
-    "per": 34.44,
+    "current_price": 184.62,
+    "per": 34.64,
     "pbr": 11.68,
     "forward_eps": 6.34,
     "forward_pe": 29.12,
-    "mdd": NaN,
-    "rsi": 52.45,
+    "mdd": -6.7,
+    "rsi": 53.76,
     "country": "US",
     "financials": [
       {
@@ -7688,7 +7688,7 @@
       180.46,
       189.61,
       184.37,
-      183.6
+      184.62
     ]
   },
   {
@@ -7698,13 +7698,13 @@
     "market_cap": 109882949632,
     "market_cap_usd": 109882949632,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 94.38,
     "per": 21.55,
     "pbr": 2.61,
     "forward_eps": 4.95,
     "forward_pe": 19.05,
-    "mdd": NaN,
-    "rsi": 52.76,
+    "mdd": -3.35,
+    "rsi": 57.53,
     "country": "US",
     "financials": [
       {
@@ -7786,7 +7786,7 @@
       95.82,
       92.47,
       91.78,
-      93.43
+      94.38
     ]
   },
   {
@@ -7796,13 +7796,13 @@
     "market_cap": 108569559040,
     "market_cap_usd": 108569559040,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 1049.51,
     "per": 23.2,
     "pbr": 3.14,
     "forward_eps": 72.69,
     "forward_pe": 14.44,
-    "mdd": NaN,
-    "rsi": 65.16,
+    "mdd": -1.73,
+    "rsi": 66.53,
     "country": "US",
     "financials": [
       {
@@ -7889,7 +7889,7 @@
       1018.84,
       1041.1,
       1029.9,
-      1043.34
+      1049.51
     ]
   },
   {
@@ -7899,13 +7899,13 @@
     "market_cap": 106307895296,
     "market_cap_usd": 106307895296,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 298.45,
     "per": null,
     "pbr": 76.43,
     "forward_eps": 3.15,
     "forward_pe": 94.67,
-    "mdd": NaN,
-    "rsi": 52.07,
+    "mdd": -22.39,
+    "rsi": 54.66,
     "country": "US",
     "financials": [
       {
@@ -7992,7 +7992,7 @@
       293.19,
       265.0,
       294.88,
-      292.95
+      298.45
     ]
   },
   {
@@ -8002,13 +8002,13 @@
     "market_cap": 101645172736,
     "market_cap_usd": 101645172736,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 181.88,
     "per": 24.78,
     "pbr": 3.39,
     "forward_eps": 8.93,
     "forward_pe": 20.36,
-    "mdd": NaN,
-    "rsi": 59.72,
+    "mdd": -1.37,
+    "rsi": 62.36,
     "country": "US",
     "financials": [
       {
@@ -8090,7 +8090,7 @@
       175.97,
       179.51,
       176.31,
-      180.26
+      181.88
     ]
   },
   {
@@ -8100,13 +8100,13 @@
     "market_cap": 96036782080,
     "market_cap_usd": 96036782080,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 241.52,
     "per": 31.7,
     "pbr": 9.74,
     "forward_eps": 8.94,
     "forward_pe": 27.0,
-    "mdd": NaN,
-    "rsi": 50.95,
+    "mdd": -2.98,
+    "rsi": 55.88,
     "country": "US",
     "financials": [
       {
@@ -8198,7 +8198,7 @@
       244.42,
       240.53,
       236.37,
-      238.9
+      241.52
     ]
   },
   {
@@ -8208,13 +8208,13 @@
     "market_cap": 83303219200,
     "market_cap_usd": 83303219200,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 80.26,
     "per": 57.74,
     "pbr": 6.36,
     "forward_eps": 4.81,
     "forward_pe": 16.7,
-    "mdd": NaN,
-    "rsi": 32.14,
+    "mdd": -49.68,
+    "rsi": 37.34,
     "country": "US",
     "financials": [
       {
@@ -8296,7 +8296,7 @@
       84.46,
       75.55,
       79.49,
-      78.08
+      80.26
     ]
   },
   {
@@ -8306,13 +8306,13 @@
     "market_cap": 81459560448,
     "market_cap_usd": 81459560448,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 209.3,
     "per": 11.46,
     "pbr": 6.66,
     "forward_eps": 30.81,
     "forward_pe": 6.79,
-    "mdd": NaN,
-    "rsi": 39.09,
+    "mdd": -41.32,
+    "rsi": 43.89,
     "country": "US",
     "financials": [
       {
@@ -8399,7 +8399,7 @@
       218.6,
       207.89,
       205.09,
-      205.06
+      209.3
     ]
   },
   {
@@ -8409,13 +8409,13 @@
     "market_cap": 79891456000,
     "market_cap_usd": 79891456000,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 281.11,
     "per": 25.08,
     "pbr": 25.44,
     "forward_eps": 12.34,
     "forward_pe": 22.79,
-    "mdd": NaN,
-    "rsi": 51.29,
+    "mdd": -6.29,
+    "rsi": 54.26,
     "country": "US",
     "financials": [
       {
@@ -8497,7 +8497,7 @@
       288.23,
       274.45,
       273.67,
-      278.79
+      281.11
     ]
   },
   {
@@ -8507,13 +8507,13 @@
     "market_cap": 77328179200,
     "market_cap_usd": 77328179200,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 91.67,
     "per": 19.67,
     "pbr": 1.24,
     "forward_eps": 14.89,
     "forward_pe": 6.16,
-    "mdd": NaN,
-    "rsi": 61.95,
+    "mdd": -1.95,
+    "rsi": 63.54,
     "country": "US",
     "financials": [
       {
@@ -8600,7 +8600,7 @@
       84.39,
       84.13,
       85.1,
-      90.61
+      91.67
     ]
   },
   {
@@ -8610,13 +8610,13 @@
     "market_cap": 76590489600,
     "market_cap_usd": 76590489600,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 147.72,
     "per": 9.54,
     "pbr": 2.32,
-    "forward_eps": 17.01,
-    "forward_pe": 8.68,
-    "mdd": NaN,
-    "rsi": 50.51,
+    "forward_eps": 16.58,
+    "forward_pe": 8.91,
+    "mdd": -10.97,
+    "rsi": 52.79,
     "country": "US",
     "financials": [
       {
@@ -8703,7 +8703,7 @@
       149.91,
       140.0,
       141.44,
-      146.37
+      147.72
     ]
   },
   {
@@ -8713,13 +8713,13 @@
     "market_cap": 76558794752,
     "market_cap_usd": 76558794752,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 96.31,
     "per": 37.47,
     "pbr": 266.05,
     "forward_eps": 4.09,
     "forward_pe": 23.56,
-    "mdd": NaN,
-    "rsi": 47.06,
+    "mdd": -5.4,
+    "rsi": 49.37,
     "country": "US",
     "financials": [
       {
@@ -8806,7 +8806,7 @@
       99.08,
       96.65,
       95.2,
-      95.81
+      96.31
     ]
   },
   {
@@ -8816,13 +8816,13 @@
     "market_cap": 74933321728,
     "market_cap_usd": 74933321728,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 284.41,
     "per": 16.19,
     "pbr": 4.13,
     "forward_eps": 25.9,
     "forward_pe": 10.98,
-    "mdd": NaN,
-    "rsi": 43.54,
+    "mdd": -57.5,
+    "rsi": 48.64,
     "country": "US",
     "financials": [
       {
@@ -8904,7 +8904,7 @@
       276.65,
       277.49,
       277.76,
-      279.0
+      284.41
     ]
   },
   {
@@ -8914,13 +8914,13 @@
     "market_cap": 74414227456,
     "market_cap_usd": 74414227456,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 234.48,
     "per": 11.3,
     "pbr": 3.32,
     "forward_eps": 9.87,
     "forward_pe": 23.75,
-    "mdd": NaN,
-    "rsi": 56.76,
+    "mdd": -8.86,
+    "rsi": 59.23,
     "country": "US",
     "financials": [
       {
@@ -9012,7 +9012,7 @@
       232.74,
       227.76,
       227.5,
-      231.82
+      234.48
     ]
   },
   {
@@ -9022,13 +9022,13 @@
     "market_cap": 69757280256,
     "market_cap_usd": 69757280256,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 328.8,
     "per": 18.0,
     "pbr": 6.91,
     "forward_eps": 20.18,
     "forward_pe": 16.3,
-    "mdd": NaN,
-    "rsi": 48.23,
+    "mdd": -13.59,
+    "rsi": 53.58,
     "country": "US",
     "financials": [
       {
@@ -9120,7 +9120,7 @@
       333.37,
       321.61,
       320.01,
-      324.0
+      328.8
     ]
   },
   {
@@ -9130,13 +9130,13 @@
     "market_cap": 69417672704,
     "market_cap_usd": 69417672704,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 47.03,
     "per": 22.08,
     "pbr": 2.66,
     "forward_eps": 3.07,
     "forward_pe": 15.34,
-    "mdd": NaN,
-    "rsi": 48.7,
+    "mdd": -21.34,
+    "rsi": 51.39,
     "country": "US",
     "financials": [
       {
@@ -9223,7 +9223,7 @@
       48.43,
       44.11,
       44.82,
-      46.38
+      47.03
     ]
   },
   {
@@ -9233,13 +9233,13 @@
     "market_cap": 69013651456,
     "market_cap_usd": 69013651456,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 76.64,
     "per": 35.32,
     "pbr": 6.9,
     "forward_eps": 3.16,
     "forward_pe": 24.24,
-    "mdd": NaN,
-    "rsi": 53.8,
+    "mdd": -39.53,
+    "rsi": 55.1,
     "country": "US",
     "financials": [
       {
@@ -9331,7 +9331,7 @@
       69.06,
       67.13,
       73.14,
-      75.76
+      76.64
     ]
   },
   {
@@ -9341,13 +9341,13 @@
     "market_cap": 68197715968,
     "market_cap_usd": 68197715968,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 47.05,
     "per": 19.85,
     "pbr": 2.66,
     "forward_eps": 3.13,
     "forward_pe": 15.02,
-    "mdd": NaN,
-    "rsi": 61.25,
+    "mdd": -53.37,
+    "rsi": 63.62,
     "country": "US",
     "financials": [
       {
@@ -9434,7 +9434,7 @@
       44.97,
       43.96,
       45.01,
-      46.53
+      47.05
     ]
   },
   {
@@ -9490,39 +9490,39 @@
       }
     ],
     "history_prices": [
-      279201.31,
-      291404.22,
-      357299.59,
+      279201.34,
+      291404.19,
+      357299.62,
       403182.34,
-      497876.5,
+      497876.53,
       488114.22,
       456386.81,
       487138.0,
-      496900.25,
+      496900.31,
       660866.38,
-      542224.19,
-      506925.69,
-      506925.69,
-      485354.38,
-      461822.06,
-      479961.53,
+      542224.25,
+      506925.72,
+      506925.72,
+      485354.41,
+      461822.03,
+      479961.59,
       527516.44,
       503003.66,
-      520652.88,
-      601055.0,
+      520652.91,
+      601055.06,
       686359.75,
       642236.62,
-      711523.62,
+      711523.56,
       688888.69,
       597364.94,
-      603269.62,
+      603269.69,
       472872.88,
       484190.34,
-      450237.94,
+      450237.97,
       418253.84,
       394634.81,
       381841.16,
-      389222.12,
+      389222.09,
       445809.38,
       408412.59,
       395643.81,
@@ -9660,13 +9660,13 @@
     "market_cap": 57691910144,
     "market_cap_usd": 57691910144,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 212.41,
     "per": 41.98,
     "pbr": 2.34,
     "forward_eps": 14.28,
     "forward_pe": 14.87,
-    "mdd": NaN,
-    "rsi": 52.21,
+    "mdd": -4.17,
+    "rsi": 54.87,
     "country": "US",
     "financials": [
       {
@@ -9758,7 +9758,7 @@
       216.49,
       209.73,
       207.93,
-      210.63
+      212.41
     ]
   },
   {
@@ -9768,13 +9768,13 @@
     "market_cap": 55546511360,
     "market_cap_usd": 55546511360,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 77.61,
     "per": null,
     "pbr": -77610.0,
     "forward_eps": -1.26,
     "forward_pe": -61.76,
-    "mdd": NaN,
-    "rsi": 72.36,
+    "mdd": -14.8,
+    "rsi": 73.21,
     "country": "US",
     "financials": [
       {
@@ -9866,7 +9866,7 @@
       59.74,
       71.58,
       71.85,
-      76.75
+      77.61
     ]
   },
   {
@@ -10092,13 +10092,13 @@
     "market_cap": 50913521664,
     "market_cap_usd": 50913521664,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 12.75,
     "per": null,
     "pbr": 1.38,
     "forward_eps": 1.85,
     "forward_pe": 6.89,
-    "mdd": NaN,
-    "rsi": 61.95,
+    "mdd": -26.63,
+    "rsi": 64.0,
     "country": "US",
     "financials": [
       {
@@ -10180,7 +10180,7 @@
       11.98,
       11.67,
       11.86,
-      12.59
+      12.75
     ]
   },
   {
@@ -10190,13 +10190,13 @@
     "market_cap": 47488733184,
     "market_cap_usd": 47488733184,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 57.17,
     "per": 10.91,
     "pbr": 2.46,
     "forward_eps": 5.9,
     "forward_pe": 9.68,
-    "mdd": NaN,
-    "rsi": 51.22,
+    "mdd": -8.42,
+    "rsi": 54.42,
     "country": "US",
     "financials": [
       {
@@ -10278,7 +10278,7 @@
       57.51,
       55.49,
       55.37,
-      56.42
+      57.17
     ]
   },
   {
@@ -10548,34 +10548,34 @@
       120760.78,
       119500.84,
       122699.16,
-      126866.67,
+      126866.66,
       131421.84,
       131034.16,
-      144699.7,
-      162726.61,
-      163598.88,
-      155589.94,
+      144699.72,
+      162726.62,
+      163598.86,
+      155589.92,
       144238.72,
-      145706.56,
-      151871.44,
+      145706.55,
+      151871.42,
       148935.77,
       142379.48,
       154904.95,
-      158819.17,
-      154024.27,
+      158819.16,
+      154024.25,
       157057.77,
       159378.47,
       153366.05,
-      157702.89,
+      157702.88,
       148437.83,
-      169136.33,
-      158885.66,
+      169136.34,
+      158885.64,
       156027.3,
       147156.5,
       167657.88,
-      181752.56,
-      178499.94,
-      169037.78,
+      181752.58,
+      178499.95,
+      169037.77,
       166080.84,
       174456.45,
       167212.25,
@@ -10859,17 +10859,17 @@
       }
     ],
     "history_prices": [
-      352792.41,
+      352792.44,
       363632.41,
       393688.75,
       424730.53,
-      450845.06,
+      450845.03,
       442468.69,
       419803.25,
       428672.34,
       436555.97,
       509479.56,
-      437541.41,
+      437541.44,
       398123.28,
       399317.41,
       397323.31,
@@ -10967,36 +10967,36 @@
       }
     ],
     "history_prices": [
-      74402.76,
-      74208.99,
-      75371.54,
+      74402.74,
+      74209.0,
+      75371.53,
       76727.84,
-      81281.14,
-      81668.64,
-      90678.36,
+      81281.13,
+      81668.65,
+      90678.35,
       99300.55,
       99671.88,
-      94688.28,
+      94688.29,
       89704.69,
-      88727.51,
+      88727.52,
       95665.46,
-      91365.89,
+      91365.88,
       89704.69,
       96447.2,
-      97326.66,
-      97717.52,
-      98348.32,
+      97326.65,
+      97717.53,
+      98348.31,
       96477.83,
       93622.88,
-      96674.73,
+      96674.72,
       92146.17,
       105830.27,
       98052.98,
       99332.78,
-      90177.23,
+      90177.24,
       105633.38,
-      107503.86,
-      106224.06,
+      107503.87,
+      106224.05,
       102778.42,
       99868.33,
       109091.52,
@@ -11029,13 +11029,13 @@
     "market_cap": 29086676992,
     "market_cap_usd": 29086676992,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 24.57,
     "per": null,
     "pbr": 0.81,
     "forward_eps": 2.03,
     "forward_pe": 12.08,
-    "mdd": NaN,
-    "rsi": 45.54,
+    "mdd": -9.71,
+    "rsi": 52.89,
     "country": "US",
     "financials": [
       {
@@ -11127,7 +11127,7 @@
       25.54,
       24.57,
       23.49,
-      23.9
+      24.57
     ]
   },
   {
@@ -11240,13 +11240,13 @@
     "market_cap": 26931736576,
     "market_cap_usd": 26931736576,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 101.72,
     "per": null,
     "pbr": 1.93,
     "forward_eps": 2.49,
     "forward_pe": 40.84,
-    "mdd": NaN,
-    "rsi": 42.81,
+    "mdd": -61.33,
+    "rsi": 46.36,
     "country": "US",
     "financials": [
       {
@@ -11338,7 +11338,7 @@
       91.32,
       97.53,
       93.67,
-      98.23
+      101.72
     ]
   },
   {
@@ -11456,12 +11456,12 @@
     "market_cap": 25608212480,
     "market_cap_usd": 25608212480,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 88.43,
     "per": 9.04,
     "pbr": 2.26,
     "forward_eps": 6.41,
     "forward_pe": 13.79,
-    "mdd": NaN,
+    "mdd": -22.72,
     "rsi": 47.39,
     "country": "US",
     "financials": [
@@ -11606,17 +11606,17 @@
     ],
     "history_prices": [
       90654.67,
-      90456.73,
+      90456.74,
       88180.48,
-      97384.49,
+      97384.5,
       104510.19,
       98077.27,
-      98176.23,
+      98176.24,
       115990.48,
       122324.43,
       144196.34,
-      116782.23,
-      111932.8,
+      116782.22,
+      111932.79,
       116683.26,
       110844.14,
       108001.98,
@@ -11667,13 +11667,13 @@
     "market_cap": 23740397568,
     "market_cap_usd": 23740397568,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 53.49,
     "per": null,
     "pbr": 7.31,
     "forward_eps": 2.62,
     "forward_pe": 20.39,
-    "mdd": NaN,
-    "rsi": 53.69,
+    "mdd": -4.84,
+    "rsi": 57.79,
     "country": "US",
     "financials": [
       {
@@ -11755,7 +11755,7 @@
       50.02,
       52.69,
       49.94,
-      51.38
+      53.49
     ]
   },
   {
@@ -11807,12 +11807,12 @@
       292216.0,
       289772.72,
       325933.22,
-      307853.0,
+      307852.97,
       341570.22,
       372844.16,
-      391901.75,
-      350366.03,
-      323489.97,
+      391901.72,
+      350366.0,
+      323489.94,
       351831.97,
       326421.91,
       311652.34,
@@ -12326,7 +12326,7 @@
       34346.74,
       32680.86,
       32405.62,
-      30827.27,
+      30827.26,
       31123.21,
       29298.23,
       30777.94,
@@ -12415,26 +12415,26 @@
     ],
     "history_prices": [
       300404.62,
-      290163.53,
-      296503.25,
+      290163.56,
+      296503.28,
       323325.09,
       358925.0,
       338930.56,
-      350634.66,
-      366240.03,
-      384283.81,
+      350634.59,
+      366240.06,
+      384283.84,
       405307.97,
       346916.12,
       330723.47,
       337102.38,
-      336121.0,
-      341027.91,
+      336121.03,
+      341027.88,
       362127.47,
-      377829.47,
+      377829.44,
       407270.72,
-      453395.34,
-      515221.97,
-      458792.94,
+      453395.38,
+      515222.0,
+      458792.91,
       439165.41,
       417478.22,
       384454.56,
@@ -12442,11 +12442,11 @@
       351430.91,
       300663.19,
       315449.91,
-      309042.34,
+      309042.31,
       307070.78,
       308549.44,
-      308056.56,
-      326293.5,
+      308056.53,
+      326293.47,
       329250.84,
       307505.03,
       334783.69,
@@ -12632,37 +12632,37 @@
     "history_prices": [
       1250484.62,
       1269222.25,
-      1126225.25,
+      1126225.12,
       1563105.88,
-      1558175.0,
+      1558174.88,
       1857975.62,
       1618332.25,
       1646931.75,
-      1640028.5,
+      1640028.38,
       2001958.88,
       1727799.0,
       1605511.88,
       1565078.25,
-      1462514.88,
+      1462514.75,
       1463501.0,
       1559161.12,
       1655807.38,
-      1619318.38,
+      1619318.5,
       1557188.75,
       1537465.12,
-      1406302.25,
-      1415397.62,
-      1358979.62,
+      1406302.12,
+      1415397.5,
+      1358979.5,
       1252082.5,
       1188736.0,
       1179827.88,
-      1045216.62,
+      1045216.69,
       1103614.12,
       1032349.38,
       1018492.38,
       1064022.62,
-      988798.75,
-      1094706.0,
+      988798.69,
+      1094706.12,
       1183787.0,
       1229411.0,
       1366564.38,
@@ -12955,7 +12955,7 @@
       95368.32,
       104275.82,
       91011.39,
-      87138.56,
+      87138.57,
       92463.7,
       86170.36,
       85773.72,
@@ -13047,11 +13047,11 @@
       }
     ],
     "history_prices": [
-      139485.47,
+      139485.48,
       135246.97,
       136980.91,
       137077.23,
-      139581.8,
+      139581.81,
       148251.48,
       157306.48,
       167421.11,
@@ -13160,35 +13160,35 @@
       51450.91,
       53683.69,
       60867.4,
-      70380.97,
-      67177.42,
-      83971.78,
-      78438.38,
-      77467.59,
+      70380.96,
+      67177.41,
+      83971.77,
+      78438.37,
+      77467.6,
       74264.05,
-      72807.9,
+      72807.89,
       76496.83,
       77661.76,
       78535.45,
-      90281.8,
+      90281.79,
       95426.88,
-      97077.19,
+      97077.2,
       92320.41,
       90767.17,
       98339.2,
       99795.36,
       98473.73,
-      104151.14,
+      104151.15,
       100823.01,
       92894.2,
       88685.09,
       84573.87,
       86825.25,
-      87804.11,
+      87804.12,
       97886.41,
       79679.54,
       86335.82,
-      98375.84,
+      98375.85,
       100039.91,
       97331.2,
       91309.69,
@@ -14308,14 +14308,14 @@
       }
     ],
     "history_prices": [
-      51100.32,
+      51100.33,
       49090.77,
       49760.62,
-      51578.8,
+      51578.79,
       51865.88,
       54449.6,
       53875.44,
-      61722.3,
+      61722.31,
       65932.82,
       61598.38,
       56964.02,
@@ -14324,13 +14324,13 @@
       58701.9,
       57446.76,
       59957.04,
-      61694.92,
+      61694.93,
       59570.84,
       58798.45,
       57253.67,
       56674.37,
-      53874.45,
-      51532.08,
+      53874.44,
+      51532.07,
       52703.26,
       53484.05,
       52020.07,
@@ -15637,26 +15637,26 @@
       }
     ],
     "history_prices": [
-      83286.58,
+      83286.57,
       81382.88,
       75766.98,
       72435.52,
-      73672.91,
+      73672.92,
       79384.0,
-      74434.41,
+      74434.4,
       85285.45,
       83096.2,
       77956.23,
-      71578.86,
-      70055.9,
-      70817.38,
-      69960.72,
-      70442.3,
+      71578.85,
+      70055.91,
+      70817.39,
+      69960.73,
+      70442.31,
       73866.59,
       81497.84,
       84041.59,
       84237.26,
-      85704.8,
+      85704.81,
       92651.2,
       92162.02,
       88731.7,
@@ -15665,10 +15665,10 @@
       86168.34,
       84492.3,
       94055.61,
-      88633.12,
+      88633.11,
       95337.29,
       90506.34,
-      90210.56,
+      90210.57,
       94351.38,
       96816.15,
       94548.56,
@@ -15853,7 +15853,7 @@
       }
     ],
     "history_prices": [
-      14422.3,
+      14422.31,
       13818.98,
       13742.37,
       14297.81,
@@ -16705,7 +16705,7 @@
       245818.05,
       247304.86,
       253252.06,
-      245322.45,
+      245322.44,
       245820.06,
       247810.52,
       253781.84,
@@ -18907,13 +18907,13 @@
     "market_cap": 0,
     "market_cap_usd": 0,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 740.23,
     "per": 22.46,
     "pbr": 1.72,
     "forward_eps": null,
     "forward_pe": null,
-    "mdd": NaN,
-    "rsi": 55.13,
+    "mdd": -4.99,
+    "rsi": 57.49,
     "country": "US_ETF",
     "financials": [],
     "history_prices": [
@@ -18969,7 +18969,7 @@
       725.71,
       703.0,
       727.39,
-      734.44
+      740.23
     ]
   },
   {
@@ -18979,13 +18979,13 @@
     "market_cap": 0,
     "market_cap_usd": 0,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 742.88,
     "per": 22.44,
     "pbr": 1.72,
     "forward_eps": null,
     "forward_pe": null,
-    "mdd": NaN,
-    "rsi": 55.14,
+    "mdd": -5.0,
+    "rsi": 57.48,
     "country": "US_ETF",
     "financials": [],
     "history_prices": [
@@ -19041,7 +19041,7 @@
       728.54,
       705.7,
       729.86,
-      737.15
+      742.88
     ]
   },
   {
@@ -19051,13 +19051,13 @@
     "market_cap": 0,
     "market_cap_usd": 0,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 680.68,
     "per": 22.46,
     "pbr": 1.74,
     "forward_eps": null,
     "forward_pe": null,
-    "mdd": NaN,
-    "rsi": 55.23,
+    "mdd": -4.97,
+    "rsi": 57.59,
     "country": "US_ETF",
     "financials": [],
     "history_prices": [
@@ -19113,7 +19113,7 @@
       667.33,
       646.45,
       668.66,
-      675.39
+      680.68
     ]
   },
   {
@@ -19123,13 +19123,13 @@
     "market_cap": 0,
     "market_cap_usd": 0,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 680.84,
     "per": 25.57,
     "pbr": 1.9,
     "forward_eps": null,
     "forward_pe": null,
-    "mdd": NaN,
-    "rsi": 55.8,
+    "mdd": -10.6,
+    "rsi": 56.88,
     "country": "US_ETF",
     "financials": [],
     "history_prices": [
@@ -19185,7 +19185,7 @@
       653.27,
       639.45,
       676.72,
-      677.26
+      680.84
     ]
   },
   {
@@ -19195,13 +19195,13 @@
     "market_cap": 0,
     "market_cap_usd": 0,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 34.82,
     "per": 18.78,
     "pbr": null,
     "forward_eps": null,
     "forward_pe": null,
-    "mdd": NaN,
-    "rsi": 50.92,
+    "mdd": -3.53,
+    "rsi": 54.61,
     "country": "US_ETF",
     "financials": [],
     "history_prices": [
@@ -19257,7 +19257,7 @@
       35.43,
       34.02,
       34.19,
-      34.51
+      34.82
     ]
   },
   {
@@ -19267,13 +19267,13 @@
     "market_cap": 0,
     "market_cap_usd": 0,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 364.72,
     "per": 21.92,
     "pbr": 2.61,
     "forward_eps": null,
     "forward_pe": null,
-    "mdd": NaN,
-    "rsi": 55.08,
+    "mdd": -4.76,
+    "rsi": 57.27,
     "country": "US_ETF",
     "financials": [],
     "history_prices": [
@@ -19329,7 +19329,7 @@
       358.78,
       347.3,
       358.68,
-      362.11
+      364.72
     ]
   },
   {
@@ -19339,13 +19339,13 @@
     "market_cap": 0,
     "market_cap_usd": 0,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 141.76,
     "per": 24.5,
     "pbr": 0.33,
     "forward_eps": null,
     "forward_pe": null,
-    "mdd": NaN,
-    "rsi": 51.36,
+    "mdd": -35.02,
+    "rsi": 50.33,
     "country": "US_ETF",
     "financials": [],
     "history_prices": [
@@ -19401,7 +19401,7 @@
       137.39,
       133.55,
       148.74,
-      143.13
+      141.76
     ]
   },
   {
@@ -19411,13 +19411,13 @@
     "market_cap": 0,
     "market_cap_usd": 0,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 448.65,
     "per": 29.17,
     "pbr": null,
     "forward_eps": null,
     "forward_pe": null,
-    "mdd": NaN,
-    "rsi": 49.66,
+    "mdd": -33.04,
+    "rsi": 48.92,
     "country": "US_ETF",
     "financials": [],
     "history_prices": [
@@ -19473,7 +19473,7 @@
       439.63,
       425.9,
       469.37,
-      451.68
+      448.65
     ]
   },
   {
@@ -19483,13 +19483,13 @@
     "market_cap": 0,
     "market_cap_usd": 0,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 167.56,
     "per": 25.78,
     "pbr": 1.12,
     "forward_eps": null,
     "forward_pe": null,
-    "mdd": NaN,
-    "rsi": 53.4,
+    "mdd": -17.43,
+    "rsi": 54.14,
     "country": "US_ETF",
     "financials": [],
     "history_prices": [
@@ -19545,7 +19545,7 @@
       160.57,
       155.83,
       168.01,
-      166.81
+      167.56
     ]
   },
   {
@@ -19555,13 +19555,13 @@
     "market_cap": 0,
     "market_cap_usd": 0,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 181.48,
     "per": 31.04,
     "pbr": 1.43,
     "forward_eps": null,
     "forward_pe": null,
-    "mdd": NaN,
-    "rsi": 49.74,
+    "mdd": -5.26,
+    "rsi": 54.07,
     "country": "US_ETF",
     "financials": [],
     "history_prices": [
@@ -19617,7 +19617,7 @@
       184.64,
       178.74,
       177.33,
-      179.76
+      181.48
     ]
   },
   {
@@ -19627,13 +19627,13 @@
     "market_cap": 0,
     "market_cap_usd": 0,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 56.1,
     "per": 15.93,
     "pbr": 1.65,
     "forward_eps": null,
     "forward_pe": null,
-    "mdd": NaN,
-    "rsi": 51.56,
+    "mdd": -6.2,
+    "rsi": 55.37,
     "country": "US_ETF",
     "financials": [],
     "history_prices": [
@@ -19689,7 +19689,7 @@
       56.23,
       54.1,
       54.7,
-      55.52
+      56.1
     ]
   },
   {
@@ -19699,13 +19699,13 @@
     "market_cap": 0,
     "market_cap_usd": 0,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 62.08,
     "per": 13.68,
     "pbr": 1.19,
     "forward_eps": null,
     "forward_pe": null,
-    "mdd": NaN,
-    "rsi": 52.66,
+    "mdd": -10.91,
+    "rsi": 54.92,
     "country": "US_ETF",
     "financials": [],
     "history_prices": [
@@ -19761,7 +19761,7 @@
       62.49,
       58.43,
       59.65,
-      61.54
+      62.08
     ]
   },
   {
@@ -19771,13 +19771,13 @@
     "market_cap": 0,
     "market_cap_usd": 0,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 77.2,
     "per": 40.76,
     "pbr": null,
     "forward_eps": null,
     "forward_pe": null,
-    "mdd": NaN,
-    "rsi": 57.03,
+    "mdd": -18.58,
+    "rsi": 57.93,
     "country": "US_ETF",
     "financials": [],
     "history_prices": [
@@ -19833,7 +19833,7 @@
       71.99,
       69.29,
       76.7,
-      76.74
+      77.2
     ]
   },
   {
@@ -19843,13 +19843,13 @@
     "market_cap": 0,
     "market_cap_usd": 0,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 268.07,
     "per": 14.05,
     "pbr": 1.23,
     "forward_eps": null,
     "forward_pe": null,
-    "mdd": NaN,
-    "rsi": 48.32,
+    "mdd": -11.57,
+    "rsi": 50.15,
     "country": "US_ETF",
     "financials": [],
     "history_prices": [
@@ -19905,7 +19905,7 @@
       274.69,
       262.19,
       266.81,
-      266.77
+      268.07
     ]
   },
   {
@@ -19915,13 +19915,13 @@
     "market_cap": 0,
     "market_cap_usd": 0,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 332.44,
     "per": null,
     "pbr": 1.96,
     "forward_eps": null,
     "forward_pe": null,
-    "mdd": NaN,
-    "rsi": 41.44,
+    "mdd": -34.78,
+    "rsi": 42.54,
     "country": "US_ETF",
     "financials": [],
     "history_prices": [
@@ -19977,7 +19977,7 @@
       346.91,
       340.79,
       333.99,
-      331.31
+      332.44
     ]
   },
   {
@@ -19987,13 +19987,13 @@
     "market_cap": 0,
     "market_cap_usd": 0,
     "currency": "USD",
-    "current_price": NaN,
+    "current_price": 79.67,
     "per": null,
     "pbr": 0.54,
     "forward_eps": null,
     "forward_pe": -3983.5,
-    "mdd": NaN,
-    "rsi": 44.91,
+    "mdd": -8.49,
+    "rsi": 43.04,
     "country": "US_ETF",
     "financials": [],
     "history_prices": [
@@ -20049,7 +20049,7 @@
       80.18,
       81.45,
       80.34,
-      79.89
+      79.67
     ]
   },
   {
@@ -20143,7 +20143,7 @@
     "history_prices": [
       45498.9,
       47308.12,
-      50588.57,
+      50588.58,
       53660.27,
       53739.8,
       56940.51,
@@ -20154,24 +20154,24 @@
       58085.29,
       57323.76,
       58787.09,
-      57089.82,
-      56383.04,
+      57089.83,
+      56383.05,
       61564.43,
       64486.12,
-      68024.99,
+      68024.98,
       69097.55,
       78774.91,
       83102.54,
       85256.38,
       92286.3,
-      91837.59,
+      91837.58,
       90521.34,
       101918.77,
       97720.77,
       94400.26,
       90247.12,
       84378.89,
-      81656.67,
+      81656.66,
       79332.29,
       76200.55,
       80660.91,
@@ -20213,7 +20213,7 @@
     "country": "KR_ETF",
     "financials": [],
     "history_prices": [
-      35839.85,
+      35839.84,
       35805.04,
       37595.04,
       40150.77,
@@ -20227,23 +20227,23 @@
       39582.57,
       40224.93,
       39557.67,
-      39980.93,
+      39980.94,
       43391.94,
       45861.8,
       49681.13,
-      50100.98,
+      50100.99,
       54668.31,
-      57540.35,
+      57540.34,
       58906.55,
       61898.25,
       64411.28,
-      62795.76,
+      62795.77,
       67831.79,
       65079.43,
       62970.28,
       61793.54,
       59440.07,
-      57315.97,
+      57315.96,
       53953.62,
       55356.25,
       56554.21,
@@ -20288,7 +20288,7 @@
       15427.15,
       15511.81,
       15979.9,
-      17150.13,
+      17150.14,
       16970.87,
       16761.27,
       15859.16,
@@ -20368,8 +20368,8 @@
       19648.71,
       20107.63,
       19992.9,
-      20332.1,
-      20875.82,
+      20332.11,
+      20875.83,
       20102.65,
       20257.28,
       21225.0,
@@ -20574,7 +20574,7 @@
     "financials": [],
     "history_prices": [
       22265.26,
-      22142.81,
+      22142.82,
       22505.25,
       22901.97,
       22657.08,
@@ -20587,7 +20587,7 @@
       22279.23,
       22161.06,
       21978.89,
-      22111.82,
+      22111.83,
       22594.34,
       23342.72,
       23603.67,
@@ -20817,7 +20817,7 @@
       28485.08,
       28037.2,
       28664.23,
-      28251.19,
+      28251.18,
       28002.36,
       27131.49,
       26649.24,
@@ -20868,13 +20868,13 @@
       12178.61,
       11940.12,
       12960.35,
-      12901.77,
+      12901.78,
       13053.1,
       12808.83,
       13122.08,
-      13073.13,
-      13063.35,
-      13268.91,
+      13073.14,
+      13063.34,
+      13268.92,
       13173.73,
       13095.23,
       13080.51,
@@ -20933,21 +20933,21 @@
     "country": "KR_ETF",
     "financials": [],
     "history_prices": [
-      12568.35,
-      12524.66,
+      12568.36,
+      12524.67,
       12995.55,
       13446.88,
       13432.27,
       13174.24,
       14332.95,
-      14219.78,
-      14400.2,
+      14219.77,
+      14400.21,
       14141.75,
       14507.49,
       14470.04,
       14435.79,
       14695.06,
-      14572.77,
+      14572.76,
       14504.28,
       14488.84,
       14694.91,
@@ -20967,7 +20967,7 @@
       15235.12,
       15235.12,
       15576.43,
-      15398.18,
+      15398.19,
       15254.6,
       15086.26,
       14615.9,
@@ -21007,22 +21007,22 @@
     "history_prices": [
       58717.86,
       62238.76,
-      66749.46,
+      66749.45,
       70329.45,
       72555.25,
       76802.23,
-      74803.97,
+      74803.98,
       81459.91,
-      85846.21,
+      85846.2,
       93750.44,
       82954.9,
-      81311.89,
+      81311.88,
       86181.72,
       80862.9,
-      80053.73,
+      80053.72,
       88318.13,
       93587.61,
-      97574.26,
+      97574.27,
       100029.58,
       115725.25,
       116757.41,
@@ -21077,22 +21077,22 @@
     "country": "KR_ETF",
     "financials": [],
     "history_prices": [
-      20399.39,
+      20399.4,
       20301.6,
       20373.51,
-      21361.02,
+      21361.03,
       22554.67,
       23382.57,
       23959.92,
       26740.81,
-      28501.72,
+      28501.71,
       27842.71,
       25179.07,
       24841.29,
       25864.28,
       25101.87,
       24342.73,
-      25683.81,
+      25683.8,
       26729.56,
       26526.21,
       26385.47,
@@ -21100,10 +21100,10 @@
       26827.42,
       26448.61,
       25813.33,
-      25905.9,
+      25905.91,
       25657.42,
       24970.43,
-      22607.37,
+      22607.38,
       24613.42,
       24613.42,
       24652.54,
@@ -21151,26 +21151,26 @@
     "history_prices": [
       20540.47,
       20364.8,
-      20168.03,
+      20168.02,
       20556.79,
       21459.12,
-      22096.0,
+      22096.01,
       23892.0,
       27599.54,
       28755.14,
       26399.26,
-      24361.11,
+      24361.12,
       24076.16,
       25061.42,
       24491.52,
       23751.96,
-      25293.11,
+      25293.1,
       26053.98,
       25690.5,
       25556.32,
       25585.49,
       24544.96,
-      24977.7,
+      24977.71,
       23693.55,
       25718.43,
       25240.27,
@@ -21180,7 +21180,7 @@
       26210.69,
       26641.65,
       25769.92,
-      25352.78,
+      25352.79,
       26449.31,
       25928.09,
       25121.68,
